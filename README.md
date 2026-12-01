@@ -13,3 +13,4 @@ A Incluá desenvolve softwares acessíveis que promovem autonomia, inclusão e p
 - **Hananda Islla Oliveira Silva** — Desenvolvedor(a) Full Stack
 - **Rafaelle Araújo Sampaio** — Designer UI/UX
 - **Odete Roitman** — Diretora e gerente de Projetos de Tecnologia
+- **Damon Salvatore** — Engenheiro de Software
